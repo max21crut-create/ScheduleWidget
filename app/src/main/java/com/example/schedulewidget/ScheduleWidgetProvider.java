@@ -70,8 +70,8 @@ public class ScheduleWidgetProvider extends AppWidgetProvider {
 
             case 4:
                 subjects = new String[]{
-                    "Физика", "Математика",
-                    "Математика", "Биология"
+                    "", "", "Физика",                   
+                    "Математика", "Математика", "Биология"
                 };
                 break;
 
