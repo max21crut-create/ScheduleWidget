@@ -74,7 +74,7 @@ public class ScheduleWidgetProvider extends AppWidgetProvider {
 
             case Calendar.WEDNESDAY:
                 subjects = new String[] {
-                    "", "", "Физика",
+                    "", "Физика",
                     "Математика", "Математика", "Биология"
                 };
                 break;
